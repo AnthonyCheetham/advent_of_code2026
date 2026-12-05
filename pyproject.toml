@@ -13,7 +13,8 @@ dependencies = []
 advent26 = "advent26:main"
 q1 = "advent26:run_q1"
 q2 = "advent26:run_q2"
-q3 = "advent26:run_q2"
+q3 = "advent26:run_q3"
+q4 = "advent26:run_q4"
 
 [build-system]
 requires = ["uv_build>=0.13.13,<0.14.0"]
