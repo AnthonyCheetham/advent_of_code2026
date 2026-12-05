@@ -1,6 +1,12 @@
-from . import q1
+from . import q1, q2
 def main() -> None:
     q1.run()
+    q2.run()
+
 
 def run_q1() -> None:
     q1.run()
+
+
+def run_q2() -> None:
+    q2.run()

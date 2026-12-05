@@ -1,11 +1,14 @@
 """"""
+import time
 
 def run() -> None:
     print("Q1:")
+    t1 = time.time()
     answers = calc_answers()
+    time_taken = time.time() - t1
     print("  Part1:", answers[0])
     print("  Part2:", answers[1])
-    print("")
+    print(f"  Time taken: {time_taken:.2f} secs")
 
 
 def load_data(fn) -> list:
