@@ -1,9 +1,10 @@
-from . import q1,q2,q3,q4
+from . import q1,q2,q3,q4,q5
 def main() -> None:
     q1.run()
     q2.run()
     q3.run()
     q4.run()
+    q5.run()
 
 
 def run_q1() -> None:
@@ -20,3 +21,7 @@ def run_q3() -> None:
 
 def run_q4() -> None:
     q4.run()
+
+
+def run_q5() -> None:
+    q5.run()
