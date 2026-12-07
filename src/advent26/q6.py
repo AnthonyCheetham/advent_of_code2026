@@ -99,7 +99,8 @@ class Grid(object):
 
     def copy_with(self, pos, num):
         """Return a copy of the grid with one position changed."""
-        new_grid = [[char for char in row] for row in self.grid]
+        # new_grid = [[char for char in row] for row in self.grid]
+        new_grid = [row.copy() for row in self.grid]
         new_grid[pos[0]][pos[1]] = num
         new_grid = Grid(new_grid, self.size, self.max_size)
 
