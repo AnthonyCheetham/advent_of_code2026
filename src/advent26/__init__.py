@@ -1,4 +1,4 @@
-from . import q1,q2,q3,q4,q5,q6
+from . import q1,q2,q3,q4,q5,q6,q7
 def main() -> None:
     q1.run()
     q2.run()
@@ -6,6 +6,7 @@ def main() -> None:
     q4.run()
     q5.run()
     print("Not running q6: too slow")
+    q7.run()
 
 
 def run_q1() -> None:
@@ -30,3 +31,7 @@ def run_q5() -> None:
 
 def run_q6() -> None:
     q6.run()
+
+
+def run_q7() -> None:
+    q7.run()
