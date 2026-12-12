@@ -20,6 +20,7 @@ q4 = "advent26:run_q4"
 q5 = "advent26:run_q5"
 q6 = "advent26:run_q6"
 q7 = "advent26:run_q7"
+q8 = "advent26:run_q8"
 
 [build-system]
 requires = ["uv_build>=0.13.13,<0.14.0"]
